@@ -9,11 +9,10 @@ Een micro interactie bestaat eigenlijk uit deze delen:
 Er zijn ook nog loops en modes.
 
 ### Live coderen
-Daarnaast heeft Sanne ook nog live gecodeerd. Met CSS kan je namelijk ook 3D coderen. Zo kan je een carousel 3D laten "draaien". Hierbij komen natuurlijk veel wiskundige berekeningen bij kijken, zoals de omtrek van een cirkel. Tip: schets je onderwerp met berekeningen voordat je daadwerkelijk aan de slag gaat. Dit is waarmee we hij aan de slag ging:
+Daarnaast heeft Sanne ook nog live gecodeerd. Met CSS kan je namelijk ook 3D coderen. <b> Met 3D geef je perspectief / diepte door te werken met afstand.</b> Zo kan je een carousel 3D laten "draaien". Hierbij komen natuurlijk veel wiskundige berekeningen bij kijken, zoals de omtrek van een cirkel. Tip: schets je onderwerp met berekeningen voordat je daadwerkelijk aan de slag gaat. Dit is waarmee we hij aan de slag ging:
 ![Schermafbeelding 2020-04-29 om 13 10 31](https://user-images.githubusercontent.com/45489420/80589771-1fc55e80-8a1b-11ea-9991-8e3e93b9102b.png)
 
 Op CSS tricks staat er ook nog een artikel die je eventueel kan lezen als je geïnteresseerd bent in hoe je met 3D kan werken.
-
 
 ### Conclusie
 Kortom, dit zijn de belangrijkste conclusies volgens Sanne:
@@ -23,3 +22,5 @@ Kortom, dit zijn de belangrijkste conclusies volgens Sanne:
 * Het is fijn als er een goede interactie is die dus aansluit bij de behoeftes en die delightful is.
 * Experimenteren kan! Dit kan goed of mis gaan. Hiervan kan je alleen maar leren. 
 
+### Little big details
+[Little big details](https://littlebigdetails.com/) is een goede inspiratiebron als je je wilt verdiepen in goede micro interacties. Het zijn kleine details die een sterke invloed kunnen hebben op de user experience!
