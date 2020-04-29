@@ -1,4 +1,4 @@
-### Client-side vs Server-side
+### Client-side vs Server-side rendering
 Aangezien we tijdens deze minor veel bezig zijn geweest met Node.js, leek het mij interessant om meer informatie te weten te komen over server-side rendering en client-side rendering. Wat is dit? Wat zijn de verschillen? 
 
 ### Server-side rendering
