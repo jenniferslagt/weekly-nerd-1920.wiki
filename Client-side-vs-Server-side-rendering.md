@@ -34,7 +34,7 @@ Welke je dus kiest, is afhankelijk van jouw website die je wilt maken. Wat is he
 ### De plus- en minpunten
 Kortom, hier zijn de plus- en minpunten van SSR en CSR apps.
 
-<b>Server-side/>
+<b>Server-side</b>
 Pluspunten:
 * SSR zorgt voor een betere vindbaarheid voor zoekmachines (SEO).  
 * De first page load is sneller.
@@ -46,7 +46,7 @@ Minpunten:
 * De volledige pagina wordt hergeladen als je deze bezoekt.
 * Er zijn minder "rijke" interacties.
 
-<b>Client-side/>
+<b>Client-side</b>
 Pluspunten: 
 * Er zijn "rijkere" interacties.
 * De website rendert sneller na de first page load.
