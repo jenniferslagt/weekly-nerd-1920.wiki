@@ -8,6 +8,7 @@ Een micro interactie bestaat eigenlijk uit deze delen:
  
 Er zijn ook nog loops en modes.
 
+### Live coderen
 Daarnaast heeft Sanne ook nog live gecodeerd. Met CSS kan je namelijk ook 3D coderen. Zo kan je een carousel 3D laten "draaien". Hierbij komen natuurlijk veel wiskundige berekeningen bij kijken, zoals de omtrek van een cirkel. Tip: schets je onderwerp met berekeningen voordat je daadwerkelijk aan de slag gaat. Dit is waarmee we hij aan de slag ging:
 
 
