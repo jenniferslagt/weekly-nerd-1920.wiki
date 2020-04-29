@@ -31,8 +31,33 @@ Dit proces haalt dus data op en verwerkt dit op de client-side.
 
 Welke je dus kiest, is afhankelijk van jouw website die je wilt maken. Wat is het doel van je website? 
 
+### De plus- en minpunten
+Kortom, hier zijn de plus- en minpunten van SSR en CSR apps.
 
+<b>Server-side/>
+Pluspunten:
+* SSR zorgt voor een betere vindbaarheid voor zoekmachines (SEO).  
+* De first page load is sneller.
+* Het is goed voor static sites.
+
+Minpunten:
+* Er worden regelmatige requests uitgevoerd.
+* Het kan langer duren om te pagina's te renderen (m.u.v first time load)
+* De volledige pagina wordt hergeladen als je deze bezoekt.
+* Er zijn minder "rijke" interacties.
+
+<b>Client-side/>
+Pluspunten: 
+* Er zijn "rijkere" interacties.
+* De website rendert sneller na de first page load.
+* Je kan gebruik maken van bepaalde JavaScript libraries.
+
+Minpunten: 
+* De SEO is minder goed, als het niet juist geïmplementeerd is. Daarnaast kan dit extra inspanning kosten.
+* De first page load kan langer duren. 
+* Maakt gebruik van een externe library.
 
 
 ### Bron
-[Client-side vs Server-side rendering: what to choose when](https://dev.to/solutelabs/client-side-vs-server-side-rendering-what-to-choose-when-20od)
+* [Client-side vs Server-side rendering: what to choose when](https://dev.to/solutelabs/client-side-vs-server-side-rendering-what-to-choose-when-20od)<br>
+* [Client-side vs. server-side rendering: why it’s not all black and white](https://www.freecodecamp.org/news/what-exactly-is-client-side-rendering-and-hows-it-different-from-server-side-rendering-bd5c786b340d/)
