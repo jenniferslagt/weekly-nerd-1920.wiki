@@ -100,9 +100,69 @@ header {
 }
 ``` 
 
+Dan zou je dat kunnen opslaan in een mixin, dat doe je op deze manier:
 
+```
+@mixin flexCenter {
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+```
+
+Nu zijn de regels code opgeslagen binnen de mixin "flexCenter". "flexCenter" is hierbij dus de naam van de mixin en kan aangepast worden. Deze mixin kan vervolgens aangeroepen worden binnen de header element met `@include flexCenter();`.  Dit wordt dan de code:
+
+```
+header {
+ @include flexCenter();
+}
+``` 
+
+### Mixins with parameters
+
+Stel je wilt de properties binnen een mixin aanpassen, dan kan je gebruikmaken van parameters. Deze parameters kunnen bijvoorbeeld variabelen zijn. Wat de waarde hiervan is, kan je zelf aanpassen via de property.
+
+Als je bijvoorbeeld de waarde van flex-direction wilt aanpassen, moet je een variabele aanmaken met het $ teken. Dit kan je dan als parameter neerzetten. Vervolgens zet je deze waarde achter de gewenste property (flex-direction):
+
+```
+@mixin flexCenter($direction) {
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ flex-direction: $direction;
+}
+```
+
+De waarde van flex-direction kan nu aangepast worden door de gewenste waarde neer te zetten in de parameter als de mixin wordt aangeroepen: 
+
+```
+header {
+  @include flexCenter(column);
+}
+```
+In dit geval wordt de waarde dus "column". Je kan natuurlijk ook meerdere parameters toevoegen, deze kan je dan scheiden door het komma teken te gebruiken.
+
+
+### @extend 
+Als je wilt dat elementen dezelfde stijl krijgen als andere elementen, dan kan dat door `@extend` te gebruiken! 
+
+Dit werkt bijvoorbeeld in de main file wanneer je een andere file importeert. De geïmporteerde code kan je dan toepassen op een element binnen de main file: 
+
+```
+@import "./header.scss"
+div {
+ @extend header;
+ background: white;
+}
+```
+
+Achter @extend komt dan de naam van de file waarvan de code wordt toegepast. Mocht je bepaalde properties willen aanpassen, dan kan je dat eronder zetten! (De laatste toegepaste waarde van een property wordt altijd toegepast bij CSS).
+
+### Berekeningen
+Mocht je willen experimenteren met bepaalde berekeningen, dan kan je altijd nog operators gebruiken binnen Sass. (Dit kan wel eens van pas komen als je 3D ontwerpt)
 
 ### Bron
+[Learn Sass In 20 Minutes | Sass Crash Course](https://www.youtube.com/watch?v=Zz6eOVaaelI)
 
 
 
