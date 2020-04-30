@@ -1,7 +1,7 @@
 Aangezien ik gedurende de minor veel gehoord heb over Sass en nog geen tijd heb gehad om dit toe te passen, leek het mij daarom interessant om te kijken wat dit precies is en hoe het werkt!
 
 ### Wat is Sass?
-Sass is een tool die ervoor zorgt dat we toffe dingen kunnen doen met CSS die we normaal gesproken niet kunnen doen. 
+Sass is een tool die ervoor zorgt dat we toffe dingen kunnen doen met CSS die we normaal gesproken niet kunnen doen. Denk aan code opsplitsen of variabelen aanmaken..
 
 ### Hoe werkt het?
 
