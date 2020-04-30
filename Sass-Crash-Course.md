@@ -118,7 +118,7 @@ header {
 }
 ``` 
 
-### Mixins with parameters
+### Mixins met parameters
 
 Stel je wilt de properties binnen een mixin aanpassen, dan kan je gebruikmaken van parameters. Deze parameters kunnen bijvoorbeeld variabelen zijn. Wat de waarde hiervan is, kan je zelf aanpassen via de property.
 
