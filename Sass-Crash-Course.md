@@ -2,6 +2,8 @@ Aangezien ik gedurende de minor veel gehoord heb over Sass en nog geen tijd heb 
 
 ### Wat is Sass?
 Sass is een tool die ervoor zorgt dat we toffe dingen kunnen doen met CSS die we normaal gesproken niet kunnen doen. Denk aan code opsplitsen of variabelen aanmaken..
+![](https://cdn-media-1.freecodecamp.org/images/1*HFYKWq92BcXJIdata7d-JQ.png)
+
 
 ### Hoe werkt het?
 
