@@ -72,6 +72,37 @@ Je gebruikt dus eerst het & teken, en dan voeg je het pseudo element toe zoals j
 
 ### Code opsplitsen
 Als je Sass code te lang wordt, kan je je code ook opsplitsen in meerdere files! 👏 
+Stel een map op (bijvoorbeeld "styles") waarbinnen deze files toegevoegd kunnen worden. Voordat je je code daadwerkelijk gaat opsplitsen, moet je je bedenken welke file je "main file" wordt. Hierin worden namelijk je stukjes codes geïmporteerd.
+
+Stel je voor dat je een main file hebt die `styles.scss` heet. Hierin staat code over de header die je apart wilt opslaan in een andere file. Dan maak je eerst een file aan die bijvoorbeeld `_header.scss` heet. Hierin zet je de code over de header in. 
+
+Nu moet dit nog geïmporteerd worden in de main file. Dit doe je op deze manier: 
+
+```
+@import './header.scss'; 
+```
+
+Het valt op dat de underscore van de file inderdaad niet wordt weergegeven bij het importeren. Dit komt doordat dit een bepaalde syntax is van Sass.
+
+Tip: let erop op welke volgorde je de files importeert. Het is handig als je de variabelen als eerste importeert!
+
+### Mixins toevoegen
+Soms gebruik je vaak dezelfde meerdere regels css code om je webpagina bijvoorbeeld responsive te maken. Bij Sass kan je deze regels opslaan binnen een functie om ze later weer aan te roepen, net als bij JavaScript! 💯 
+Bij Sass noem je dit alleen geen functies, maar "mixins".
+
+Stel je voor je hebt deze code binnen de header:
+
+```
+header {
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+``` 
+
+
+
+### Bron
 
 
 
