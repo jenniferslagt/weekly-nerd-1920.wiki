@@ -42,7 +42,8 @@ Nadat je Node.js en Socket.io geïnstalleerd hebt en geïmporteerd hebt in de (s
 
 ### events
 Door de variabele `io` te gebruiken, heb je de mogelijkheid om events uit te voeren. Denk aan het ontvangen van connecties of berichten. Wat gebeurt er dan?
-Met `.on` wordt er een functie uitgevoerd als een er een bepaald event plaatsvindt. Bijvoorbeeld:
+
+Met `.on` kan je een event creëren die vervolgens een functie uitvoerd. Bijvoorbeeld:
 
 ``` io.on("connection", socket => {
 console.log("A user connected")
@@ -52,10 +53,13 @@ console.log("A user connected")
 Hierbij is het event de `"connection"`, en de socket (parameter) een client. Als een client connect, wordt er een bericht weergegeven in de console binnen de terminal. 
 
 
+
 ## Client 
 Ook hier moet Socket.io geïmporteerd worden. Ik heb dat gedaan door een variabele aan te maken waarbij de `io` van de server geïmporteerd wordt: 
 
 ```const socket = io('http://localhost:3000')```
+
+Als je data gebruikt, is dit meestal afkomstig van de server. 
 
 
 
