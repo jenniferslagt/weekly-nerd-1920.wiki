@@ -1,5 +1,5 @@
 # Wat is Socket.io?
-Socket.io, oftwel WebSockets, is een JavaScript framework voor real time applicaties (bijvoorbeeld chatten). Hiermee is het mogelijk om te communiceren tussen de server en de web clients. Zo kan de server berichten sturen naar de clients, die uitgevoerd worden met events. Het werkt in principe op elke browser en apparaat. 
+Socket.io, oftwel WebSockets, is een JavaScript framework voor real time applicaties (bijvoorbeeld chatten). Hiermee is het mogelijk om te communiceren tussen de server en de web clients. Zo kan de server berichten sturen naar de clients, die uitgevoerd worden met events. Het werkt in principe op elke browser en apparaat. Het is in 2011 uitgevonden.
 
 # HTTP & WebSockets 
 
@@ -22,7 +22,17 @@ De eerste request die gemaakt wordt, is een HTTP GET request (die de gebruiker l
 Om gebruik te maken van Socket.io heb je node.js nodig. Als je dit hebt kun je het vervolgens installeren via npm.
 
 ### Installatie
-   
+Via de Command Line kan je de module van webSockets installeren met: 
+```npm install socket.io```   
+Deze dependency wordt dan toegevoegd aan `package.json`. 
 
+Om dit vervolgens te importeren, zet je in de server-side JavaScript:
+```const io = require('socket.io')(http);```
+
+Onthoudt dat Socket.io eigenlijk uit twee delen bestaat:
+1. Het werkt op de Node.js server (met HTTP).
+2. Het werkt op de client side dat geladen wordt op de browser.
+
+# Code
 
 # Bron
