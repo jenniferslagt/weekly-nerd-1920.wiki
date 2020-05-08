@@ -1,5 +1,5 @@
 # Wat is Socket.io?
-Socket.io, oftwel WebSockets, is een JavaScript framework voor real time applicaties (bijvoorbeeld chatten). Hiermee is het mogelijk om te communiceren tussen de server en de web clients. Zo kan de server berichten sturen naar de clients, die uitgevoerd worden met events. Het werkt in principe op elke browser en apparaat. Het is in 2011 uitgevonden.
+Socket.io is een library voor real time applicaties (bijvoorbeeld chatten). Hiermee is het mogelijk om te communiceren tussen de server en de web clients. Zo kan de server berichten sturen naar de clients, die uitgevoerd worden met events. Het werkt in principe op elke browser en apparaat. Het is in 2011 uitgevonden.
 
 # HTTP & Socket.io 
 
@@ -47,12 +47,16 @@ Met `.on` wordt er een functie uitgevoerd als een er een bepaald event plaatsvin
 ``` io.on("connection", socket => {
 console.log("A user connected")
 }) ```
+<br>
 
-Hierbij is het event de connectie, en de socket (parameter) een client. Als een client connect, wordt er een bericht weergegeven in de console binnen de terminal. 
-
+Hierbij is het event de `"connection"`, en de socket (parameter) een client. Als een client connect, wordt er een bericht weergegeven in de console binnen de terminal. 
 
 
 ## Client 
+Ook hier moet Socket.io geïmporteerd worden. Ik heb dat gedaan door een variabele aan te maken waarbij de `io` van de server geïmporteerd wordt: 
+
+```const socket = io('http://localhost:3000')```
+
 
 
 # Bron
