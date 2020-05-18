@@ -1,6 +1,6 @@
-Gedurende vakken viel het mij op dat ik soms nog een beetje moeite had met de basis dingen. Dit zijn eigenlijk struikelblokken die mij wel eens in de weg zitten. Daarom heb ik besloten om een oefeningen te volgen via freeCodeCamp, ik heb me voornamelijk gefocust op data management. Hoe kan je data creeëren / updateten / filteren? 
+Gedurende vakken viel het mij op dat ik soms nog een beetje moeite had met de basis dingen. Dit zijn eigenlijk struikelblokken die heel vervelend en eigenlijk onnodig zijn. Daarom heb ik besloten om een oefeningen te volgen via freeCodeCamp, ik heb me voornamelijk gefocust op data management. Hoe kan je data creeëren / updateten / filteren? 
 
-Ik heb de opdrachten onder het kopje Basic Data Structures van "JavaScript Algorithms and Data Structure Certification" gevolgd.
+Ik heb de opdrachten onder het kopje "Basic Data Structures" van "JavaScript Algorithms and Data Structure Certification" gevolgd.
 
 ### 1. Introduction to the Basic Data Structure Challenges
 Data kan opgeslagen worden in JavaScript. Dit kan in een array of in een object. Je hebt toegang tot deze data en deze data kan gemanipuleerd worden. Daarnaast kan je ook data kopiëren hierbinnen. Hierbij gaan we verder in de verschillen tussen arrays en objecten, en in welke situaties je deze het beste kan toepassen.
