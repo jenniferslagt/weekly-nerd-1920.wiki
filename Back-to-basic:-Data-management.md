@@ -1,0 +1,95 @@
+Gedurende vakken viel het mij op dat ik soms nog een beetje moeite had met de basis dingen. Dit zijn eigenlijk struikelblokken die mij wel eens in de weg zitten. Daarom heb ik besloten om een oefeningen te volgen via freeCodeCamp, ik heb me voornamelijk gefocust op data management. Hoe kan je data creeëren / updateten / filteren? 
+
+Ik heb de opdrachten onder het kopje Basic Data Structures van "JavaScript Algorithms and Data Structure Certification" gevolgd.
+
+### 1. Introduction to the Basic Data Structure Challenges
+Data kan opgeslagen worden in JavaScript. Dit kan in een array of in een object. Je hebt toegang tot deze data en deze data kan gemanipuleerd worden. Daarnaast kan je ook data kopiëren hierbinnen. Hierbij gaan we verder in de verschillen tussen arrays en objecten, en in welke situaties je deze het beste kan toepassen.
+
+### 2. Use an Array to Store a Collection of Data
+Een array kan booleans, strings of nummers bevatten. 
+Dit is een "one-dimensional array". Het heeft dus maar één level, oftwel: er zijn geen arrays binnen deze array genest. 
+``` 
+let simpleArray = ['one', 2, 'three', true, false, undefined, null];
+console.log(simpleArray.length);
+// logs 7
+```
+
+Met de property `array.length()` kan je de grootte van de array bekijken die uitgedrukt is in een getal. Je hebt ook "multi-dimensional arrays". Deze is complexer en bestaat uit een array waarbinnen meerdere arrays zitten. Deze array bevat ook objecten: 
+```
+let complexArray = [
+  [
+    {
+      one: 1,
+      two: 2
+    },
+    {
+      three: 3,
+      four: 4
+    }
+  ],
+  [
+    {
+      a: "a",
+      b: "b"
+    },
+    {
+      c: "c",
+      d: "d"
+    }
+  ]
+];
+```
+
+Kortom: binnen arrays kunnen object opgeslagen worden. 
+
+### 3. Access an Array's Contents Using Bracket Notation
+Een kenmerk van elke data structuur is niet alleen om data op te slaan, maar ook om data op te halen. Op deze manier kan je toegang hebben tot een array: je kan items "selecteren en ophalen" door de index te gebruiken. Dit is het nummer van het item binnen een array. Je bent met tellen vanaf 0. Dus het eerste item heeft een index van 0. Deze index kan je binnen de brackets zetten achter de naam van de array: 
+```
+let ourVariable = simpleArray[0];
+// ourVariable is nu gelijk aan "one"
+```
+
+Dit principe kan je ook andersom doen. Je kan een index gelijkstellen aan een bepaalde waarde, waardoor de item met deze index aangepast kan worden: 
+```
+simpleArray[1] = "two";
+
+simpleArray is nu: 
+simpleArray = ['one', "two", 'three', true, false, undefined, null];
+```
+
+### 4. Add Items to an Array with push() and unshift()
+Arrays kan je veranderen. Zo kan je dingen aanpassen, verwijderen of toevoegen. Met `Array.push()` en `Array.unshift()` kan je een array aanpassen. Beide methoden nemen één of meer elementen als parameters voegen deze elementen toe aan de array. Dit gebeurt als je `array.push()` gebruikt. Er worden dan elementen aan het einde van de array toegevoegd. Met `array.unshift()` worden er elementen aan het begin van de array toegevoegd. 
+Bijvoorbeeld:
+```
+let twentyThree = 'XXIII';
+let romanNumerals = ['XXI', 'XXII'];
+
+romanNumerals.unshift('XIX', 'XX');
+// now equals ['XIX', 'XX', 'XXI', 'XXII']
+
+romanNumerals.push(twentyThree);
+// now equals ['XIX', 'XX', 'XXI', 'XXII', 'XXIII']
+// Je kan dus ook variabele gebruiken om elementen toe te voegen.
+
+```
+
+### 5. Remove Items from an Array with pop() and shift()
+Ook met `array.pop()` en `array.shift()` kan je de array aanpassen. Met `array.pop()` kan je een element aan het einde van een array verwijderen. En met `array.shift()` kan je een element aan het begin van de array verwijderen. Het verschil tussen deze twee t.o.v `push()` en `unshift()` is dat deze methoden geen parameters bevatten. Tenslotte halen ze een enkel element weg. Bijvoorbeeld: 
+```
+let greetings = ['whats up?', 'hello', 'see ya!'];
+
+greetings.pop();
+// now equals ['whats up?', 'hello']
+
+greetings.shift();
+// now equals ['hello']
+```
+Je kan ook de waarde van het verwijderde element returnen met deze methodes:
+```
+let popped = greetings.pop();
+// returns 'hello'
+// greetings now equals []
+``` 
+
+## Bron
+[JavaScript Algorithms and Data Structure Certification > Basic data structures](https://www.freecodecamp.org/learn)
