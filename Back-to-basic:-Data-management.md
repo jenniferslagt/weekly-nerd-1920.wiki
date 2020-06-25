@@ -168,7 +168,36 @@ let todaysWeather = weatherConditions.slice(1, 3);
 // weatherConditions still equals ['rain', 'snow', 'sleet', 'hail', 'clear']
 
 ```
+Een voorbeeld in functie is:
+
+```
+function forecast(arr) {
+  // Only change code below this line
+  return arr.slice(2,4);
+}
+
+// Only change code above this line
+console.log(forecast(['cold', 'rainy', 'warm', 'sunny', 'cool', 'thunderstorms']));
+// returns ['warm', 'sunny'] in the console
+```
+
 </details>
+
+<details>
+<summary>9. Copy an Array with the Spread Operator </summary>
+<br>
+Met `.splice()` kan je selectief elementen kopiëren. Maar met ES6 nieuwe spread operator kan je alle elementen kopiëren met een simpele syntax: `...`. Bijvoorbeeld: 
+
+```
+let thisArray = [true, true, undefined, false, null];
+let thatArray = [...thisArray];
+// thatArray equals [true, true, undefined, false, null]
+// thisArray remains unchanged, and is identical to thatArray
+```
+
+
+</details>
+
 
 
 
