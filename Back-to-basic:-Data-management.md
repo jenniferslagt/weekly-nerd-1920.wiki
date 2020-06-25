@@ -114,7 +114,7 @@ let popped = greetings.pop();
 </details>
 
 <details>
-<summary>5. Remove Items Using splice()</summary>
+<summary>6. Remove Items Using splice()</summary>
 <br>
 Met `.splice()` kan je één of meerdere elementen verwijderen uit een array, ongeacht de plek hiervan. `.splice()` kan 3 parameters meenemen. De eerste twee ronde getallen zijn kunnen indexen of posities zijn. Het eerste getal geeft aan vanaf welk element (gebaseerd op de index) er verwijderd moet worden. Het tweede getal / parameter geeft aan hoeveel elementen er verwijderd moeten worden. Bijvoorbeeld:
 
@@ -135,6 +135,41 @@ let newArray = array.splice(3,2)
 // newArray equals ['really', 'happy']
 ```
 </details>
+
+<details>
+<summary>7. Add Items Using `splice()`</summary>
+<br>
+Bij de vorige opdracht hebben we `.splice()` gebruikt met twee parameters, terwijl je er drie kan toevoegen. Deze derde parameter geeft aan hoeveel elementen er moeten worden toegevoegd. Hierdoor kan je makkelijk elementen switchen of meerdere elementen toevoegen. Bijvoorbeeld:
+
+```
+const numbers = [10, 11, 12, 12, 15];
+const startIndex = 3;
+const amountToDelete = 1;
+
+numbers.splice(startIndex, amountToDelete, 13, 14);
+// the second entry of 12 is removed, and we add 13 and 14 at the same index
+console.log(numbers);
+// returns [ 10, 11, 12, 13, 14, 15 ]
+``` 
+
+Op dezelfde plek van de index waar elementen verwijderd worden, worden er dus ook elementen toegevoegd.
+</details>
+
+<details>
+<summary>8. Copy Array Items Using `slice()`</summary>
+<br>
+`.slice()` past geen array aan, maar kopieert een aantal elementen uit een array naar een nieuwe array. `.slice()` heeft twee parameters, waarbij de eerste parameter aangeeft op welke index de array wordt gekopieerd. De tweede parameters geeft aan waar het kopiëren stopt. Let er hierbij op dat het kopiëren hierbij stopt, dus het element met deze index wordt niet gekopiëerd. Bijvoorbeeld: 
+
+```
+let weatherConditions = ['rain', 'snow', 'sleet', 'hail', 'clear'];
+
+let todaysWeather = weatherConditions.slice(1, 3);
+// todaysWeather equals ['snow', 'sleet'];
+// weatherConditions still equals ['rain', 'snow', 'sleet', 'hail', 'clear']
+
+```
+</details>
+
 
 
 ## Bron
