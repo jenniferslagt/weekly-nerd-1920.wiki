@@ -113,5 +113,29 @@ let popped = greetings.pop();
 ``` 
 </details>
 
+<details>
+<summary>5. Remove Items Using splice()</summary>
+<br>
+Met `.splice()` kan je één of meerdere elementen verwijderen uit een array, ongeacht de plek hiervan. `.splice()` kan 3 parameters meenemen. De eerste twee ronde getallen zijn kunnen indexen of posities zijn. Het eerste getal geeft aan vanaf welk element (gebaseerd op de index) er verwijderd moet worden. Het tweede getal / parameter geeft aan hoeveel elementen er verwijderd moeten worden. Bijvoorbeeld:
+
+```
+let array = ['today', 'was', 'not', 'so', 'great'];
+
+array.splice(2, 2);
+// remove 2 elements beginning with the 3rd element
+// array now equals ['today', 'was', 'great']
+```
+
+`.splice()` kan elementen weghalen, maar kan ook een nieuwe array returnen:
+
+```
+let array = ['I', 'am', 'feeling', 'really', 'happy'];
+
+let newArray = array.splice(3,2)
+// newArray equals ['really', 'happy']
+```
+</details>
+
+
 ## Bron
 [JavaScript Algorithms and Data Structure Certification > Basic data structures](https://www.freecodecamp.org/learn)
