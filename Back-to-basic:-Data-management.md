@@ -2,10 +2,18 @@ Gedurende vakken viel het mij op dat ik soms nog een beetje moeite had met de ba
 
 Ik heb de opdrachten onder het kopje "Basic Data Structures" van "JavaScript Algorithms and Data Structure Certification" gevolgd.
 
-### 1. Introduction to the Basic Data Structure Challenges
-Data kan opgeslagen worden in JavaScript. Dit kan in een array of in een object. Je hebt toegang tot deze data en deze data kan gemanipuleerd worden. Daarnaast kan je ook data kopiëren hierbinnen. Hierbij gaan we verder in de verschillen tussen arrays en objecten, en in welke situaties je deze het beste kan toepassen.
 
-### 2. Use an Array to Store a Collection of Data
+<details>
+<summary>1. Introduction to the Basic Data Structure Challenges
+</summary>
+<br>
+Data kan opgeslagen worden in JavaScript. Dit kan in een array of in een object. Je hebt toegang tot deze data en deze data kan gemanipuleerd worden. Daarnaast kan je ook data kopiëren hierbinnen. Hierbij gaan we verder in de verschillen tussen arrays en objecten, en in welke situaties je deze het beste kan toepassen.</details>
+
+
+<details>
+<summary> 2. Use an Array to Store a Collection of Data</summary>
+<br>
+
 Een array kan booleans, strings of nummers bevatten. 
 Dit is een "one-dimensional array". Het heeft dus maar één level, oftwel: er zijn geen arrays binnen deze array genest. 
 ``` 
@@ -41,8 +49,13 @@ let complexArray = [
 ```
 
 Kortom: binnen arrays kunnen object opgeslagen worden. 
+</details>
 
-### 3. Access an Array's Contents Using Bracket Notation
+
+<details>
+<summary>3. Access an Array's Contents Using Bracket Notation</summary>
+<br>
+
 Een kenmerk van elke data structuur is niet alleen om data op te slaan, maar ook om data op te halen. Op deze manier kan je toegang hebben tot een array: je kan items "selecteren en ophalen" door de index te gebruiken. Dit is het nummer van het item binnen een array. Je bent met tellen vanaf 0. Dus het eerste item heeft een index van 0. Deze index kan je binnen de brackets zetten achter de naam van de array: 
 ```
 let ourVariable = simpleArray[0];
@@ -56,8 +69,12 @@ simpleArray[1] = "two";
 simpleArray is nu: 
 simpleArray = ['one', "two", 'three', true, false, undefined, null];
 ```
+</details>
 
-### 4. Add Items to an Array with push() and unshift()
+<details>
+<summary>4. Add Items to an Array with push() and unshift()</summary>
+<br>
+
 Arrays kan je veranderen. Zo kan je dingen aanpassen, verwijderen of toevoegen. Met `Array.push()` en `Array.unshift()` kan je een array aanpassen. Beide methoden nemen één of meer elementen als parameters voegen deze elementen toe aan de array. Dit gebeurt als je `array.push()` gebruikt. Er worden dan elementen aan het einde van de array toegevoegd. Met `array.unshift()` worden er elementen aan het begin van de array toegevoegd. 
 Bijvoorbeeld:
 ```
@@ -72,8 +89,12 @@ romanNumerals.push(twentyThree);
 // Je kan dus ook variabele gebruiken om elementen toe te voegen.
 
 ```
+</details>
 
-### 5. Remove Items from an Array with pop() and shift()
+<details>
+<summary> 5. Remove Items from an Array with pop() and shift()</summary>
+<br>
+
 Ook met `array.pop()` en `array.shift()` kan je de array aanpassen. Met `array.pop()` kan je een element aan het einde van een array verwijderen. En met `array.shift()` kan je een element aan het begin van de array verwijderen. Het verschil tussen deze twee t.o.v `push()` en `unshift()` is dat deze methoden geen parameters bevatten. Tenslotte halen ze een enkel element weg. Bijvoorbeeld: 
 ```
 let greetings = ['whats up?', 'hello', 'see ya!'];
@@ -90,6 +111,7 @@ let popped = greetings.pop();
 // returns 'hello'
 // greetings now equals []
 ``` 
+</details>
 
 ## Bron
 [JavaScript Algorithms and Data Structure Certification > Basic data structures](https://www.freecodecamp.org/learn)
