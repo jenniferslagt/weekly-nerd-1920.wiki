@@ -349,9 +349,140 @@ De array zal er dan zo uit zien:
 
 
 <details>
-<summary> 15. </summary>
+<summary> 15. Modify an Object Nested Within an Object </summary>
 <br>
-hai
+Ook objecten kunnen complexer worden. Zo kunnen object properties genest zijn in een bepaalde diepte, waarbij de bijbehorende waardes ook weer verschillende soorten datastructuren kunnen hebben, denk aan arrays of misschien wel andere objecten. 
+In het volgende voorbeeld heeft `nestedObject` drie properties: id, date en data. Let erop hoe verschillend en complex de waardes ervan kunnen zijn:
+```
+let nestedObject = {
+  id: 28802695164,
+  date: 'December 31, 2016',
+  data: {
+    totalUsers: 99,
+    online: 80,
+    onlineStatus: {
+      active: 67,
+      away: 13,
+      busy: 8
+    }
+  }
+};
+```
+
+Echter kan je nog steeds dezelfde notaties gebruiken als bij de vorige opdracht om toegang te krijgen tot benodigde informatie: 
+```
+nestedObject.data.onlineStatus.busy = 10;
+```
 </details> 
+
+<details>
+<summary> 16. Access Property Names with Bracket Notation </summary>
+<br>
+Een bracket notatie kan erg bruikbaar zijn omdat je op deze manier toegang kan hebben tot properties op een dynamische manier. In dit voorbeeld wil je bijvoorbeeld de waarde van een gescand product hebben m.b.v een functie:
+
+```
+let foods = {
+  apples: 25,
+  oranges: 32,
+  plums: 28,
+  bananas: 13,
+  grapes: 35,
+  strawberries: 27
+};
+
+function checkInventory(scannedItem) {
+  // Only change code below this line
+return foods[scannedItem]
+  // Only change code above this line
+}
+
+console.log(checkInventory("apples"));
+
+```
+
+Hieruit wordt dus 25 gelogd in de console.
+</details> 
+
+<details>
+<summary> 17. Use the delete Keyword to Remove Object Properties </summary>
+<br>
+Je kan natuurlijk ook een key-value paar verwijderen uit een object. Als je bijvoorbeeld het object `foods` hebt en je wilt de 'apples' key verwijderen, kan je dat simpel weg doen met het keyword `delete`:
+
+```
+delete foods.apples;
+
+```
+</details> 
+
+<details>
+<summary> 18.  Check if an Object has a Property </summary>
+<br>
+Nu we objecten kunnen aanpassen, is het handig om te weten hoe je kan zoeken door een object met een specifieke property. Dit kan op twee manieren: met de `hasOwnProperty()` method of met de `in` keyword. Als we bijvoorbeeld het object `users` hebben met een property 'Alan' kan we dit op deze manier checken:
+
+```
+users.hasOwnProperty('Alan');
+'Alan' in users;
+// both return true
+``` 
+</details> 
+
+<details>
+<summary> 19. Iterate Through the Keys of an Object with a for...in Statement</summary>
+<br>
+Soms wil je itereren door alle keys in een object. Dit kan met de syntax genaamd de for in statement. Voor het object 'users', kan dit er zo uit zien:
+```
+for (let user in users) {
+  console.log(user);
+}
+
+// logs:
+Alan
+Jeff
+Sarah
+Ryan
+```
+
+Hierbij is de variabele 'user' bepaald. De variabele wordt telkens gereset waardoor dus elke naam geprint wordt. Let op, objecten hebben niet een bepaalde volgorde in het opslaan van keys (maar arrays wel). De volgorde wordt pas bepaald als je toegang gaat vragen naar de property.
+</details> 
+
+<details>
+<summary> 20. Generate an Array of All Object Keys with Object.keys() </summary>
+<br>
+Je kan ook een array genereren die de keys van een object heeft. Dit kan door de het object als een argument mee te geven in de `Object.keys()` methode. Dit zal een array met strings returnen waarbij die eigenlijk elke property in een object representeerd. Ook hierbij is er geen specifieke volgorde tot de entries in de array. Bijvoorbeeld:
+
+```
+let users = {
+  Alan: {
+    age: 27,
+    online: false
+  },
+  Jeff: {
+    age: 32,
+    online: true
+  },
+  Sarah: {
+    age: 48,
+    online: false
+  },
+  Ryan: {
+    age: 19,
+    online: true
+  }
+};
+
+function getArrayOfUsers(obj) {
+  // Only change code below this line
+return Object.keys(obj)
+  // Only change code above this line
+}
+
+console.log(getArrayOfUsers(users));
+// returns [ 'Alan', 'Jeff', 'Sarah', 'Ryan' ]
+
+```
+</details> 
+
+Kortom: ik heb veel tijd gestoken in het oefenen en begrijpen van deze oefeningen en heb er ook veel van geleerd. Zeer nuttig om gebruik van te maken in de toekomst!
+
 ## Bron
 [JavaScript Algorithms and Data Structure Certification > Basic data structures](https://www.freecodecamp.org/learn)
