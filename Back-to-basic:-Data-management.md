@@ -446,3 +446,48 @@ Ryan
 Hierbij is de variabele 'user' bepaald. De variabele wordt telkens gereset waardoor dus elke naam geprint wordt. Let op, objecten hebben niet een bepaalde volgorde in het opslaan van keys (maar arrays wel). De volgorde wordt pas bepaald als je toegang gaat vragen naar de property.
 
 </details> 
+
+
+<details>
+<summary> 20. Generate an Array of All Object Keys with Object.keys() </summary>
+<br>
+
+Je kan ook een array genereren die de keys van een object heeft. Dit kan door de het object als een argument mee te geven in de `Object.keys()` methode. Dit zal een array met strings returnen waarbij die eigenlijk elke property in een object representeerd. Ook hierbij is er geen specifieke volgorde tot de entries in de array. Bijvoorbeeld:
+
+
+```
+let users = {
+  Alan: {
+    age: 27,
+    online: false
+  },
+  Jeff: {
+    age: 32,
+    online: true
+  },
+  Sarah: {
+    age: 48,
+    online: false
+  },
+  Ryan: {
+    age: 19,
+    online: true
+  }
+};
+
+function getArrayOfUsers(obj) {
+  // Only change code below this line
+return Object.keys(obj)
+  // Only change code above this line
+}
+
+console.log(getArrayOfUsers(users));
+// returns [ 'Alan', 'Jeff', 'Sarah', 'Ryan' ]
+
+```
+</details> 
+
+Kortom: ik heb veel tijd gestoken in het oefenen en begrijpen van deze oefeningen en heb er ook veel van geleerd. Zeer nuttig om gebruik van te maken in de toekomst!
+
+## Bron
+[JavaScript Algorithms and Data Structure Certification > Basic data structures](https://www.freecodecamp.org/learn)
