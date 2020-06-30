@@ -430,12 +430,13 @@ users.hasOwnProperty('Alan');
 <summary> 19. Iterate Through the Keys of an Object with a for...in Statement</summary>
 <br>
 Soms wil je itereren door alle keys in een object. Dit kan met de syntax genaamd de for in statement. Voor het object 'users', kan dit er zo uit zien:
+
 ```
 for (let user in users) {
   console.log(user);
 }
 
-// logs:
+// console.log:
 Alan
 Jeff
 Sarah
@@ -443,4 +444,5 @@ Ryan
 ```
 
 Hierbij is de variabele 'user' bepaald. De variabele wordt telkens gereset waardoor dus elke naam geprint wordt. Let op, objecten hebben niet een bepaalde volgorde in het opslaan van keys (maar arrays wel). De volgorde wordt pas bepaald als je toegang gaat vragen naar de property.
+
 </details> 
