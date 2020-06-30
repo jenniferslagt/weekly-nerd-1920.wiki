@@ -264,6 +264,44 @@ Statement 3 is executed (every time) after the code block has been executed.
 <details>
 <summary>13. Create complex multi-dimensional arrays </summary>
 <br>
+Arrays kunnen heel complex worden. Een complexe datastructuur van arrays is bijvoorbeeld dat het uit meerdere geneste arrays gemaakt kan worden of al bestaat waarbinnen weer verschillende levels ontstaan. Dit is een multi-dimensionale array, oftewel een geneste array. Bijvoorbeeld:
+
+```
+let nestedArray = [ // top, or first level - the outer most array
+  ['deep'], // an array within an array, 2 levels of depth
+  [
+    ['deeper'], ['deeper'] // 2 arrays nested 3 levels deep
+  ],
+  [
+    [
+      ['deepest'], ['deepest'] // 2 arrays nested 4 levels deep
+    ],
+    [
+      [
+        ['deepest-est?'] // an array nested 5 levels deep
+      ]
+    ]
+  ]
+];
+
+```
+
+Je komt dit wel eens tegen als je met veel data aan de slag gaat. Met een complexe bracket notatie, heb je toegang tot verschillende levels binnen een array:
+
+```
+console.log(nestedArray[2][1][0][0][0]);
+// logs: deepest-est?
+``` 
+
+Je kan een stukje data ook aanpassen op een bepaalde plek door de waarde van de bracket notatie hiervan gelijk te stellen:
+
+```
+nestedArray[2][1][0][0][0] = 'deeper still';
+
+console.log(nestedArray[2][1][0][0][0]);
+// now logs: deeper still
+```
+
 
 
 </details>
