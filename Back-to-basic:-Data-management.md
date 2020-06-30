@@ -194,10 +194,79 @@ let thatArray = [...thisArray];
 // thatArray equals [true, true, undefined, false, null]
 // thisArray remains unchanged, and is identical to thatArray
 ```
+</details>
+
+<details>
+<summary>10. Combine Arrays with the Spread Operator </summary>
+<br>
+Een ander groot voordeel van de spread operator, is dat je arrays makkelijk kan combineren. Oftewel: je kan een array toevoegen aan een andere array op elke index. Bijvoorbeeld:
+
+```
+let thisArray = ['sage', 'rosemary', 'parsley', 'thyme'];
+
+let thatArray = ['basil', 'cilantro', ...thisArray, 'coriander'];
+// thatArray now equals ['basil', 'cilantro', 'sage', 'rosemary', 'parsley', 'thyme', 'coriander']
+```
+</details>
+
+
+<details>
+<summary>11. Check For The Presence of an Element With indexOf() </summary>
+<br>
+Aangezien arrays aangepast of gemuteerd kunnen worden, kan je niet direct zien waar een stukje data zit of dat dat stukje data wel bestaat. Hiervoor kan je `indexOf()` gebruiken, die nagaat in de array of het aangegeven element bestaat. `indexOf()` krijgt namelijk het element mee als parameter en returnt de positie (index) van dit element. Als het element niet bestaat, wordt er `-1` gereturnt. Bijvoorbeeld:
+
+```
+let fruits = ['apples', 'pears', 'oranges', 'peaches', 'pears'];
+
+fruits.indexOf('dates'); // returns -1
+fruits.indexOf('oranges'); // returns 2
+fruits.indexOf('pears'); // returns 1, the first index at which the element exists
+```
+</details>
+
+<details>
+<summary>12. Iterate Through All an Array's Items Using For Loops</summary>
+<br>
+Soms is het handig om te itereren door elk item van een array om één of meerdere items te vinden, of om data te manipuleren gebaseerd op een bepaalde criteria. JavaScript heeft verschillende methodes om te itereren door een array, waarbij je verschillende resultaten kan krijgen. Denk bijvoorbeeld aan `every()`, `forEach()`, `map()`. Maar de meest flexibele technique met veel controle is de `for` loop. Bijvoorbeeld:
+
+```
+function greaterThanTen(arr) {
+  let newArr = [];
+  for (let i = 0; i < arr.length; i++) {
+    if (arr[i] > 10) {
+      newArr.push(arr[i]);
+    }
+  }
+  return newArr;
+}
+
+greaterThanTen([2, 12, 8, 14, 80, 0, 1]);
+// returns [12, 14, 80]
+```
+
+Maar wat gebeurt er eigenlijk? Als je een `for` loop gebruikt, wordt er 'geloopt' door de array die tot elk element toegang heeft. Elk element gaat door een simpele creëerde 'test', namelijk: `let i = 0; i < arr.length; i++)` binnen de `for` loop en `(arr[i] > 10)` bij de if state. Op deze manier worden alle elementen die groter dan 10 zijn gereturnt. 
+
+De `for` loop heeft deze syntax:
+
+```
+for (statement 1; statement 2; statement 3) {
+  // code block to be executed
+}
+```
+
+Statement 1 is executed (one time) before the execution of the code block.
+
+Statement 2 defines the condition for executing the code block.
+
+Statement 3 is executed (every time) after the code block has been executed.
+</details>
+
+<details>
+<summary>13. Create complex multi-dimensional arrays </summary>
+<br>
 
 
 </details>
-
 
 
 
