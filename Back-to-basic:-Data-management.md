@@ -301,12 +301,57 @@ nestedArray[2][1][0][0][0] = 'deeper still';
 console.log(nestedArray[2][1][0][0][0]);
 // now logs: deeper still
 ```
+</details>
 
+<details>
+<summary>14. Add Key-Value Pairs to JavaScript Objects </summary>
+<br>
+Objects zijn eigenlijk collecties van key-waarde paren. Het zijn stukjes data (waardes) die verbonden zijn aan unieke identiefers: namelijk properties (keys). Bijvoorbeeld het object tekkenCharacter:
 
+```
+const tekkenCharacter = {
+  player: 'Hwoarang',
+  fightingStyle: 'Tae Kwon Doe',
+  human: true
+};
+```
 
+Je kan ook een property met een waarde toevoegen:
+```
+tekkenCharacter.origin = 'South Korea'; // The property is origin and the value of this is 'South Korea'
+
+```
+
+Je kan ook een key-value paar toevoegen met een bracket notatie. Dit kan handig zijn als er een space in de key zit of als je een variabele gebruikt om de property een naam de geven. Bijvoorbeeld met de string:
+```
+tekkenCharacter['hair color'] = 'dyed orange';
+
+```
+
+Dit is het voorbeeld met de variabele: 
+```
+const eyes = 'eye color';
+tekkenCharacter[eyes] = 'brown';
+```
+
+De array zal er dan zo uit zien:
+```
+{
+  player: 'Hwoarang',
+  fightingStyle: 'Tae Kwon Doe',
+  human: true,
+  origin: 'South Korea',
+  'hair color': 'dyed orange',
+  'eye color': 'brown'
+};
+```
 </details>
 
 
-
+<details>
+<summary> 15. </summary>
+<br>
+hai
+</details> 
 ## Bron
 [JavaScript Algorithms and Data Structure Certification > Basic data structures](https://www.freecodecamp.org/learn)
