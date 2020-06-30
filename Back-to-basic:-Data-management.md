@@ -450,6 +450,7 @@ Hierbij is de variabele 'user' bepaald. De variabele wordt telkens gereset waard
 <br>
 Je kan ook een array genereren die de keys van een object heeft. Dit kan door de het object als een argument mee te geven in de `Object.keys()` methode. Dit zal een array met strings returnen waarbij die eigenlijk elke property in een object representeerd. Ook hierbij is er geen specifieke volgorde tot de entries in de array. Bijvoorbeeld:
 
+
 ```
 let users = {
   Alan: {
@@ -480,6 +481,7 @@ console.log(getArrayOfUsers(users));
 // returns [ 'Alan', 'Jeff', 'Sarah', 'Ryan' ]
 
 ```
+
 </details> 
 
 Kortom: ik heb veel tijd gestoken in het oefenen en begrijpen van deze oefeningen en heb er ook veel van geleerd. Zeer nuttig om gebruik van te maken in de toekomst!
